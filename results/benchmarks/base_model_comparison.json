@@ -1,0 +1,20 @@
+[
+  {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "params_millions": 888.6,
+    "sample_size": 25,
+    "astronomy_mcq_accuracy": 0.72,
+    "avg_latency_sec": 5.939,
+    "tokens_per_sec": 7.37,
+    "peak_vram_mb": 1210.8
+  },
+  {
+    "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "params_millions": 906.1,
+    "sample_size": 25,
+    "astronomy_mcq_accuracy": 0.6,
+    "avg_latency_sec": 6.806,
+    "tokens_per_sec": 6.59,
+    "peak_vram_mb": 1866.7
+  }
+]

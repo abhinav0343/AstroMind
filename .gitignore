@@ -1,0 +1,22 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env
+*.pem
+
+# Large pretrained base weights & embedding caches (auto-downloaded on first run)
+models/base/
+models/embeddings/
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

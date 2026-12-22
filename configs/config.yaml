@@ -1,0 +1,90 @@
+# AstroMind: Astronomy-Specialized Small Language Model (SLM)
+# Project Configuration
+
+project:
+  name: AstroMind
+  subtitle: "Astronomy-Specialized Small Language Model"
+  version: "1.0.0"
+  seed: 42
+
+paths:
+  root: "."
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  eval_data_dir: "data/eval"
+  base_models_dir: "models/base"
+  lora_adapter_dir: "models/lora_adapter"
+  merged_model_dir: "models/merged_astromind"
+  embeddings_dir: "models/embeddings"
+  vectorstore_dir: "vectorstore"
+  benchmarks_dir: "results/benchmarks"
+  figures_dir: "results/figures"
+
+models:
+  primary_candidate: "Qwen/Qwen2.5-1.5B-Instruct"
+  secondary_candidate: "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+  embedding_model: "BAAI/bge-small-en-v1.5"
+  max_seq_length: 1024
+
+fine_tuning:
+  method: "QLoRA"
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_compute_dtype: "float16"
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.08
+  weight_decay: 0.01
+  max_steps: -1
+
+rag:
+  chunk_size_words: 180
+  chunk_overlap_words: 40
+  top_k: 4
+  min_relevance_threshold: 0.58
+  low_confidence_threshold: 0.68
+
+inference:
+  max_new_tokens: 384
+  temperature: 0.2
+  top_p: 0.9
+  repetition_penalty: 1.1
+  offline_mode_default: false
+
+categories:
+  - "Solar System"
+  - "Planets and Moons"
+  - "Stars and Stellar Evolution"
+  - "Black Holes"
+  - "Neutron Stars"
+  - "White Dwarfs"
+  - "Galaxies"
+  - "Cosmology"
+  - "Dark Matter"
+  - "Dark Energy"
+  - "Astrophysics"
+  - "Space Telescopes"
+  - "Space Exploration"
+  - "Astronomical Observations"
+  - "Exoplanets"
+  - "Meteor Showers and Celestial Events"
+
+live_api:
+  nasa_api_key: "DEMO_KEY"
+  apod_url: "https://api.nasa.gov/planetary/apod"
+  neows_url: "https://api.nasa.gov/neo/rest/v1/feed"
+  iss_url: "http://api.open-notify.org/iss-now.json"
+  spaceflight_news_url: "https://api.spaceflightnewsapi.net/v4/articles/"

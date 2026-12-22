@@ -1,0 +1,156 @@
+{
+  "leakage_audit": {
+    "train_count": 999,
+    "eval_count": 234,
+    "overlap_count": 0,
+    "leakage_free": true
+  },
+  "demos": [
+    {
+      "demo": "Demo 1 (Basic)",
+      "level": "Beginner",
+      "question": "What is a black hole?",
+      "confidence_status": "HIGH_CONFIDENCE",
+      "latency_sec": 2.289,
+      "tokens_per_sec": 8.74,
+      "answer": "A black hole is a region where gravity is so intense that nothing escapes it except gravitational waves.",
+      "top_source": "Black Holes"
+    },
+    {
+      "demo": "Demo 4 (Intermediate)",
+      "level": "Intermediate",
+      "question": "What is a black hole?",
+      "confidence_status": "HIGH_CONFIDENCE",
+      "latency_sec": 1.859,
+      "tokens_per_sec": 10.76,
+      "answer": "A black hole is a region where gravity is so intense that nothing escapes it except gravitational waves.",
+      "top_source": "Black Holes"
+    },
+    {
+      "demo": "Demo 4 (Advanced)",
+      "level": "Advanced",
+      "question": "What is a black hole?",
+      "confidence_status": "HIGH_CONFIDENCE",
+      "latency_sec": 3.016,
+      "tokens_per_sec": 11.27,
+      "answer": "A black hole is a region in space where gravity is so intense that nothing, not even light, can escape once it crosses the boundary, called the event horizon.",
+      "top_source": "Black Holes"
+    },
+    {
+      "demo": "Demo 2 (Comparison)",
+      "level": "Intermediate",
+      "question": "Explain the difference between a neutron star and a white dwarf.",
+      "confidence_status": "HIGH_CONFIDENCE",
+      "latency_sec": 22.906,
+      "tokens_per_sec": 12.14,
+      "answer": "Based on Wikipedia (CC-BY-SA Astronomy Encyclopedia): Evidence: [Source 1: White dwarf | Wikipedia (CC-BY-SA Astronomy Encyclopedia) | Score=0.80] A white dwarf is a very dense type of star: in an Earth-sized volume, it packs a mass that is comparable to the Sun. A white dwarf radiates light from residual heat and eventual crystallization, not from nuclear fusion. Stars like the Sun, whose mass is not high enough to collapse into a neutron star or black hole, are expected to become white dwarf stars later in their evolution. The nearest known white dwarf is Sirius B, at 8.6 light years, the smaller component of the Sirius binary star. In 1910, Henry Norris Russell, Edward Charles Pickering and Williamina Fleming discovered that, despite being a dim star, 40 Eridani B was of spectral type A, or white. This would become known as the first white dwarf. The name white dwarf was coined by Willem Jacob Luyten in 1922. In 1931 Subrahmanyan Chandrasekhar developed a physical model of white dwarfs and he won the 1983 Nobel Prize in Physics for studies in the evolution of stars. These compact stars are composed mostly of a highly compressed form of matter. The composition",
+      "top_source": "White dwarf"
+    },
+    {
+      "demo": "Demo 3 (JWST Source-Grounded)",
+      "level": "Intermediate",
+      "question": "How does the James Webb Space Telescope observe distant galaxies?",
+      "confidence_status": "HIGH_CONFIDENCE",
+      "latency_sec": 20.152,
+      "tokens_per_sec": 12.36,
+      "answer": "It uses infrared light. Specifically, The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope. This enables investigations across many fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets. Despite Webb's mirror diameter being 2.7 times larger than that of the Hubble Space Telescope, it produces images of comparable resolution because it observes in the infrared spectrum, which has longer wavelengths than the Hubble's visible spectrum. The longer the wavelength the telescope is designed to observe, the larger the information-gathering surface (mirrors in the infrared spectrum or antenna area in the millimeter and radio ranges) required to achieve the desired resolution. The Webb was launched on 25 December 2021 on an Ariane 5 rocket from Kourou, French Guiana. In January 2022, it arrived at its destination, a solar orbit near the Sun\u2013Earth.",
+      "top_source": "James Webb Space Telescope"
+    },
+    {
+      "demo": "Demo 5 (Uncertainty Guardrail)",
+      "level": "Intermediate",
+      "question": "What is the exact atmospheric oxygen percentage measured on the fictional exoplanet Xylar-9b?",
+      "confidence_status": "INSUFFICIENT_EVIDENCE",
+      "latency_sec": 0.01,
+      "tokens_per_sec": 0.0,
+      "answer": "I cannot verify or answer this reliably because of unverified designation(s) Xylar-9b. Rather than fabricating unverified astronomy facts, please provide verified catalog details, or use the Live Sky Ephemeris tab with your latitude/longitude and date.",
+      "top_source": "Mars"
+    }
+  ],
+  "ephemeris": {
+    "timestamp_utc": "2026-12-21 19:50 UTC",
+    "observer": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "moon": {
+      "phase_name": "Waxing Gibbous",
+      "illumination_pct": 92.5,
+      "lunar_age_days": 12.8,
+      "next_full_moon_utc": "2026/12/24 01:28:09",
+      "next_new_moon_utc": "2027/1/7 20:24:19"
+    },
+    "planets": [
+      {
+        "planet": "Mercury",
+        "altitude_deg": -69.8,
+        "azimuth_deg": 82.3,
+        "above_horizon_now": false,
+        "constellation": "Ophiuchus",
+        "magnitude": -0.62
+      },
+      {
+        "planet": "Venus",
+        "altitude_deg": -29.8,
+        "azimuth_deg": 89.0,
+        "above_horizon_now": false,
+        "constellation": "Libra",
+        "magnitude": -4.36
+      },
+      {
+        "planet": "Mars",
+        "altitude_deg": 35.4,
+        "azimuth_deg": 96.6,
+        "above_horizon_now": true,
+        "constellation": "Leo",
+        "magnitude": 0.11
+      },
+      {
+        "planet": "Jupiter",
+        "altitude_deg": 46.3,
+        "azimuth_deg": 100.9,
+        "above_horizon_now": true,
+        "constellation": "Leo",
+        "magnitude": -2.19
+      },
+      {
+        "planet": "Saturn",
+        "altitude_deg": -5.3,
+        "azimuth_deg": 274.1,
+        "above_horizon_now": false,
+        "constellation": "Cetus",
+        "magnitude": 0.81
+      }
+    ],
+    "upcoming_meteor_showers": [
+      {
+        "name": "Ursids",
+        "peak_date": "2026-12-22",
+        "days_until_peak": 0,
+        "expected_zhr": 10,
+        "parent_body": "Comet 8P/Tuttle"
+      },
+      {
+        "name": "Quadrantids",
+        "peak_date": "2027-01-03",
+        "days_until_peak": 12,
+        "expected_zhr": 120,
+        "parent_body": "2003 EH1"
+      },
+      {
+        "name": "Lyrids",
+        "peak_date": "2027-04-22",
+        "days_until_peak": 121,
+        "expected_zhr": 18,
+        "parent_body": "Comet Thatcher"
+      },
+      {
+        "name": "Eta Aquariids",
+        "peak_date": "2027-05-06",
+        "days_until_peak": 135,
+        "expected_zhr": 50,
+        "parent_body": "Comet Halley"
+      }
+    ]
+  }
+}

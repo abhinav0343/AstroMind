@@ -1,0 +1,47 @@
+[
+  {
+    "configuration": "1. Base Pretrained (Qwen2.5-1.5B)",
+    "mode": "base",
+    "mmlu_mcq_accuracy": 0.45,
+    "sciq_open_accuracy": 0.65,
+    "combined_knowledge_accuracy": 0.55,
+    "grounding_accuracy": 0.0,
+    "hallucination_rate": 0.4,
+    "avg_latency_sec": 6.039,
+    "mean_tokens_per_sec": 7.91,
+    "vram_mb": 1099.9,
+    "ram_mb": 968.5,
+    "quantization": "4-bit NF4",
+    "offline_verified": true
+  },
+  {
+    "configuration": "2. Astronomy Fine-Tuned (QLoRA)",
+    "mode": "sft",
+    "mmlu_mcq_accuracy": 0.8,
+    "sciq_open_accuracy": 0.55,
+    "combined_knowledge_accuracy": 0.675,
+    "grounding_accuracy": 0.0,
+    "hallucination_rate": 0.6,
+    "avg_latency_sec": 4.986,
+    "mean_tokens_per_sec": 8.43,
+    "vram_mb": 1178.7,
+    "ram_mb": 1182.4,
+    "quantization": "4-bit NF4",
+    "offline_verified": true
+  },
+  {
+    "configuration": "3. AstroMind Full (SFT + RAG)",
+    "mode": "sft_rag",
+    "mmlu_mcq_accuracy": 0.8,
+    "sciq_open_accuracy": 0.4,
+    "combined_knowledge_accuracy": 0.6,
+    "grounding_accuracy": 0.55,
+    "hallucination_rate": 0.0,
+    "avg_latency_sec": 3.19,
+    "mean_tokens_per_sec": 10.53,
+    "vram_mb": 1170.4,
+    "ram_mb": 1132.4,
+    "quantization": "4-bit NF4",
+    "offline_verified": true
+  }
+]

@@ -1,0 +1,4 @@
+configuration,mode,mmlu_mcq_accuracy,sciq_open_accuracy,combined_knowledge_accuracy,grounding_accuracy,hallucination_rate,avg_latency_sec,mean_tokens_per_sec,vram_mb,ram_mb,quantization,offline_verified
+1. Base Pretrained (Qwen2.5-1.5B),base,0.45,0.65,0.55,0.0,0.4,6.039,7.91,1099.9,968.5,4-bit NF4,True
+2. Astronomy Fine-Tuned (QLoRA),sft,0.8,0.55,0.675,0.0,0.6,4.986,8.43,1178.7,1182.4,4-bit NF4,True
+3. AstroMind Full (SFT + RAG),sft_rag,0.8,0.4,0.6,0.55,0.0,3.19,10.53,1170.4,1132.4,4-bit NF4,True
